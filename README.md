@@ -12,7 +12,6 @@ I build **AI agents and MCP tooling for enterprise support** at [Automattic](htt
 | Project | What |
 |---|---|
 | [XCloner](https://github.com/watchfulli/XCloner-Wordpress) | Backup and restore for WordPress. Founder and main contributor (800+ commits). Acquired by Watchful, 2020 |
-| [Sticky OS](https://github.com/Sticky-OS/sticky-os) | ESP32-S3 e-paper firmware: 13 apps, 10 languages, OTA with rollback |
 | [mcp-wordpress-remote](https://github.com/Automattic/mcp-wordpress-remote) | Contributor: MCP for WordPress |
 | [WordPress Core](https://profiles.wordpress.org/ovidiul/) | Contributor credited in 5 releases |
 

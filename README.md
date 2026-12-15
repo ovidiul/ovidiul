@@ -6,7 +6,6 @@ I build **AI agents and MCP tooling for enterprise support** at [Automattic](htt
 - 🤖 AI agents with guardrails: confidence gates, humans in the loop, and cost per run you can measure
 - 🔌 Model Context Protocol (MCP) servers and Claude Code skills
 - 🧩 WordPress at scale: Core contributor (5.7, 5.9, 6.0, 6.1, 7.0), WooCommerce, Elasticsearch
-- 🛠️ On the side: open-source firmware ([Sticky OS](https://github.com/Sticky-OS/sticky-os)) and a local-first AI lab at home
 
 **Selected work**
 | Project | What |
